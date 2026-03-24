@@ -1,0 +1,162 @@
+/* Page background */
+.apt-page {
+  height: 100vh;
+  background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+
+/* Main card */
+.apt-card {
+  background: #ffffff;
+  width: 850px;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Top section */
+.apt-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Left form side */
+.apt-form-side {
+  flex: 1;
+}
+
+.apt-title {
+  margin-bottom: 15px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* Form */
+.apt-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.apt-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.apt-label {
+  font-size: 14px;
+  margin-bottom: 4px;
+  color: #555;
+}
+
+.apt-input {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.apt-input:focus {
+  border-color: #4f46e5;
+}
+
+/* Button */
+.apt-btn {
+  margin-top: 10px;
+  padding: 8px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.apt-btn:hover {
+  background: #4338ca;
+}
+
+/* Right image */
+.apt-img-side {
+  flex: 1;
+  text-align: right;
+}
+
+.apt-illustration {
+  width: 200px;
+}
+
+/* Divider */
+.apt-divider {
+  margin: 20px 0;
+}
+
+/* Bottom header */
+.apt-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.apt-list-title {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Starred button */
+.apt-starred-btn {
+  border: 1px solid #4f46e5;
+  background: transparent;
+  color: #4f46e5;
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.apt-starred-btn.active {
+  background: #4f46e5;
+  color: white;
+}
+
+/* Appointment list */
+.apt-list {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Item */
+.apt-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #eee;
+  background: #fafafa;
+}
+
+.apt-item-title {
+  font-weight: bold;
+}
+
+.apt-item-date {
+  font-size: 13px;
+  color: gray;
+}
+
+/* Star icon */
+.apt-star {
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* Empty text */
+.apt-empty {
+  text-align: center;
+  color: gray;
+}
